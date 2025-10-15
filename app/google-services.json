@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "923517080189",
+    "project_id": "auth-teste-4b17d",
+    "storage_bucket": "auth-teste-4b17d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:923517080189:android:4251a6841041aa9c5f9714",
+        "android_client_info": {
+          "package_name": "br.com.guedes.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADUk9bfO7TpJv6YTqSyp_bNKH8dlaQC7U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
